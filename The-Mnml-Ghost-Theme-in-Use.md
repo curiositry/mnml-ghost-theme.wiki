@@ -6,8 +6,14 @@ These two blogs that I maintain, and are official ‘demos’ of MNML, both of w
 - [MNML Theme Demo](http://mnml.herokuapp.com)
 
 ## Sites I’ve run across
-
-
-
+- [Exploits of a Programmer](vickychijwani.me) — Vicky Chijwani's blog
+- [Serban Constantin](fuzz.me.uk) — @fuzzmz’s ramblings on tech, life, and randomness
+- [Geekrise.com](geekrise.com) — Geek, bioinformático & gamer
+- [Ali Adair’s blog](blog.aliadair.co.uk) — The stuff left behind
+- [blog.konart.me](http://blog.konart.me/)
+- [](http://tico-coding.ghost.io/ (no longer)
+- [Too Much Information](http://107.170.41.146/) — Ideas longer than 140 characters
+- [http://kristology.com/](http://kristology.com/)
+- [Eliot Reeves](http://www.eliotreev.es) — Life is like riding a bicycle. To keep your balance, you must keep moving.
 
 (note: if you’re site is listed here and you’d like it *removed*, contact me or open an issue)
