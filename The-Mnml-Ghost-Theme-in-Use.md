@@ -11,7 +11,6 @@ These two blogs that I maintain, and are official ‘demos’ of MNML, both of w
 - [Geekrise.com](geekrise.com) — Geek, bioinformático & gamer
 - [Ali Adair’s blog](blog.aliadair.co.uk) — The stuff left behind
 - [blog.konart.me](http://blog.konart.me/)
-- [](http://tico-coding.ghost.io/ (no longer)
 - [Too Much Information](http://107.170.41.146/) — Ideas longer than 140 characters
 - [http://kristology.com/](http://kristology.com/)
 - [Eliot Reeves](http://www.eliotreev.es) — Life is like riding a bicycle. To keep your balance, you must keep moving.
