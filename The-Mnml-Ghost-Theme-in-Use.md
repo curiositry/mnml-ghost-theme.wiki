@@ -13,7 +13,9 @@ These two blogs that I maintain, and are official ‘demos’ of MNML, both of w
 - [blog.konart.me](http://blog.konart.me/)
 - [Too Much Information](http://107.170.41.146/) — Ideas longer than 140 characters
 - [http://kristology.com/](http://kristology.com/)
-- [Eliot Reeves](http://www.eliotreev.es) — Life is like riding a bicycle. To keep your balance, you must keep moving.
+- [Ben Visser’s Blog](https://blog.benvisser.me/)
+- [Chanpin.io](https://chanpin.io/)
+- ~~[Eliot Reeves](http://www.eliotreev.es)~~
 - [Mathfrak.me](http://www.mathfrak.me/)
 
 (note: if you’re site is listed here and you’d like it *removed*, contact me or open an issue)
