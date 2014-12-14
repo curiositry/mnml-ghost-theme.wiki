@@ -17,5 +17,7 @@ These two blogs that I maintain, and are official ‘demos’ of MNML, both of w
 - [Chanpin.io](https://chanpin.io/)
 - ~~[Eliot Reeves](http://www.eliotreev.es)~~
 - [Mathfrak.me](http://www.mathfrak.me/)
+- [Eniz Gülek - Front-End Developer](http://enizgulek.com)
+- [Camroncade](http://www.camroncade.com/) — Artisan web development, mostly using Laravel.
 
 (note: if you’re site is listed here and you’d like it *removed*, contact me or open an issue)
