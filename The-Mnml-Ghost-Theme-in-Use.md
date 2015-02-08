@@ -21,5 +21,9 @@ These two blogs that I maintain, and are official ‘demos’ of MNML, both of w
 - [Camroncade](http://www.camroncade.com/) — Artisan web development, mostly using Laravel.
 - [Maciej Jakubowiak](http://maciej.jakubowiak.eu)
 - [Adam Kaliński](http://adamkalinski.com/)
+- [Process Mechanics](https://processmechanics.com)
+- [maciej jakubowiak](http://maciej.jakubowiak.eu/)
+- [Brian Kelly’s Blog](http://blog.briankelley.me/)
+- [Yaniv Kessler's blog](http://blog.yanivkessler.com/) — Thoughts, code and everything inbetween
 
 (note: if you’re site is listed here and you’d like it *removed*, contact me or open an issue)
