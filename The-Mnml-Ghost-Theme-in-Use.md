@@ -25,5 +25,6 @@ These two blogs that I maintain, and are official ‘demos’ of MNML, both of w
 - [maciej jakubowiak](http://maciej.jakubowiak.eu/)
 - [Brian Kelly’s Blog](http://blog.briankelley.me/)
 - [Yaniv Kessler's blog](http://blog.yanivkessler.com/) — Thoughts, code and everything inbetween
+- [Aiwa Company Blog](http://blog.aiwa.us.com/)
 
 (note: if you’re site is listed here and you’d like it *removed*, contact me or open an issue)
