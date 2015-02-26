@@ -6,10 +6,10 @@ These two blogs that I maintain, and are official ‘demos’ of MNML, both of w
 - [MNML Theme Demo](http://mnml.herokuapp.com)
 
 ## Sites I’ve run across
-- [Exploits of a Programmer](vickychijwani.me) — Vicky Chijwani's blog
-- [Serban Constantin](fuzz.me.uk) — @fuzzmz’s ramblings on tech, life, and randomness
-- [Geekrise.com](geekrise.com) — Geek, bioinformático & gamer
-- [Ali Adair’s blog](blog.aliadair.co.uk) — The stuff left behind
+- [Exploits of a Programmer](http://vickychijwani.me) — Vicky Chijwani's blog
+- [Serban Constantin](http://fuzz.me.uk) — @fuzzmz’s ramblings on tech, life, and randomness
+- [Geekrise.com](http://geekrise.com) — Geek, bioinformático & gamer
+- [Ali Adair’s blog](http://blog.aliadair.co.uk) — The stuff left behind
 - [blog.konart.me](http://blog.konart.me/)
 - [Too Much Information](http://107.170.41.146/) — Ideas longer than 140 characters
 - [http://kristology.com/](http://kristology.com/)
@@ -27,4 +27,4 @@ These two blogs that I maintain, and are official ‘demos’ of MNML, both of w
 - [Yaniv Kessler's blog](http://blog.yanivkessler.com/) — Thoughts, code and everything inbetween
 - [Aiwa Company Blog](http://blog.aiwa.us.com/)
 
-(note: if you’re site is listed here and you’d like it *removed*, contact me or open an issue)
+(note: if your site is listed here and you’d like it *removed*, contact me or open an issue)
