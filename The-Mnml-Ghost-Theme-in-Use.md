@@ -15,7 +15,6 @@ These two blogs that I maintain, and are official ‘demos’ of MNML, both of w
 - [http://kristology.com/](http://kristology.com/)
 - [Ben Visser’s Blog](https://blog.benvisser.me/)
 - [Chanpin.io](https://chanpin.io/)
-- ~~[Eliot Reeves](http://www.eliotreev.es)~~
 - [Mathfrak.me](http://www.mathfrak.me/)
 - [Eniz Gülek - Front-End Developer](http://enizgulek.com)
 - [Camroncade](http://www.camroncade.com/) — Artisan web development, mostly using Laravel.
@@ -27,5 +26,7 @@ These two blogs that I maintain, and are official ‘demos’ of MNML, both of w
 - [Yaniv Kessler's blog](http://blog.yanivkessler.com/) — Thoughts, code and everything inbetween
 - [Aiwa Company Blog](http://blog.aiwa.us.com/)
 - [van9ogh's Blog](http://forestgump.me/)
+- [Pear of the Week](http://www.trevorewen.com/) — Financial obscurity, (slowly) learning maturity.
+
 
 (note: if your site is listed here and you’d like it *removed*, contact me or open an issue)
