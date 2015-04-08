@@ -27,6 +27,8 @@ These two blogs that I maintain, and are official ‘demos’ of MNML, both of w
 - [Aiwa Company Blog](http://blog.aiwa.us.com/)
 - [van9ogh's Blog](http://forestgump.me/)
 - [Pear of the Week](http://www.trevorewen.com/) — Financial obscurity, (slowly) learning maturity.
+- [Electronic Bits](http://electronicbits.io) — A Software Engineer's view on technically interesting stuff
+
 
 
 (note: if your site is listed here and you’d like it *removed*, contact me or open an issue)
