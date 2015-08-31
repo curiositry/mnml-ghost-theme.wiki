@@ -30,7 +30,9 @@ These two blogs that I maintain, and are official ‘demos’ of MNML, both of w
 - [Electronic Bits](http://electronicbits.io) — A Software Engineer's view on technically interesting stuff
 - [WikiSecure Blogs](http://wikisecure.net/) — Security for fun
 - [Sean Fallows](http://seanfallows.com/) — Fire Protection Geek
-
+- [Usanoid](http://tewi.tk/)
+- [La web de cubells](http://vcubells.net/)
+- [Aetema](http://aetema2.ghost.io/) — El blog de la Asociación Española de Terapeutas de Mano y Extremidad Superior
 
 
 (note: if your site is listed here and you’d like it *removed*, contact me or open an issue)
