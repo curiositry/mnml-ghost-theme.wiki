@@ -25,5 +25,14 @@ incoherent words on clouds
 - [Fritz](https://www.fritz.ninja/)
 - [app3](http://www.app3.com/) — 
 Java, Javascript, databases and cloud stuff
+- [AwardAce Blog](http://blog.awardace.com/)
+- [Training 4 Developers](http://t4d.io/) — Teaching JavaScript to the world!
+- [Peter Jordan’s blog](http://peterjordan.info) — Digital strategist
+- [Bret Martin’s blog](http://bam.miranda.org/) — 
+trying to automate myself out of a job
+- [Rob Milner, IT Geek](http://www.remilner.co.uk/) — 
+Just another blog about all things techy & geeky!
+- [Stattleship](http://blog.stattleship.com/) — Sports stats & social media
+
 
 (note: if your site is listed here and you’d like it *removed*, contact me or open an issue)
