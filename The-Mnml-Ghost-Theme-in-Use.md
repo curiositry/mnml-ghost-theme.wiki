@@ -18,6 +18,12 @@ These two blogs that I maintain, and are official ‘demos’ of MNML, both of w
 - [WikiSecure Blogs](http://wikisecure.net/) — Security for fun
 - [Usanoid](http://tewi.tk/)
 - [Aetema](http://aetema2.ghost.io/) — El blog de la Asociación Española de Terapeutas de Mano y Extremidad Superior
-
+- [Cogito Ergo Fun](http://cogitoergofun.ghost.io/) — 
+Random ideas, mostly about software solutions to real world problems.
+- [Slightly Foggy](http://slightlyfoggy.com/) — 
+incoherent words on clouds
+- [Fritz](https://www.fritz.ninja/)
+- [app3](http://www.app3.com/) — 
+Java, Javascript, databases and cloud stuff
 
 (note: if your site is listed here and you’d like it *removed*, contact me or open an issue)
