@@ -33,6 +33,6 @@ trying to automate myself out of a job
 - [Rob Milner, IT Geek](http://www.remilner.co.uk/) — 
 Just another blog about all things techy & geeky!
 - [Stattleship](http://blog.stattleship.com/) — Sports stats & social media
-
+- [Ivan Smirnov's Blog](https://blog.ivansmirnov.name/) — Thoughts on tech projects and life advice.
 
 (note: if your site is listed here and you’d like it *removed*, contact me or open an issue)
