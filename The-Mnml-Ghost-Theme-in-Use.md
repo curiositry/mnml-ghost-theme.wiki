@@ -11,6 +11,7 @@ I’ve run across some interesting (and handsome) blogs recently that are using 
 - [Ivan Smirnov's Blog](https://blog.ivansmirnov.name/) — Thoughts on tech projects and life advice.
 - [Blog of David Getchel](https://blog.davidgetchel.com/) — Adventures, Creativity & Simple Living
 - [Code Lemur](https://blog.codelemur.com/) — Assorted nuts, fruits, and vegetables. The occasional scavenged app carcass.
+- [(Waste) Sharing Is Caring](https://blog.sharewaste.com/) — Give your thoughts a second chance
 
 
 (note: if your site is listed here and you’d like it *removed*, contact me or open an issue)
